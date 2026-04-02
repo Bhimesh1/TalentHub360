@@ -38,7 +38,7 @@ export default function HeroSaaS() {
                         className="rounded-full bg-[#0271E4] hover:bg-blue-700 text-white px-8 h-14 text-lg shadow-xl shadow-blue-500/20 transition-all hover:scale-105"
                         asChild
                     >
-                        <a href="http://localhost:5173/recruiter/marketplace" target="_blank" rel="noopener noreferrer">
+                        <a href="https://talenthub360.onrender.com/marketplace" target="_blank" rel="noopener noreferrer">
                             Start Hiring Now
                             <ArrowRight className="ml-2 w-5 h-5" />
                         </a>

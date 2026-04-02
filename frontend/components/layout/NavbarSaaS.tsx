@@ -41,7 +41,7 @@ export default function NavbarSaaS() {
                         className="hidden sm:inline-flex text-slate-600 hover:text-[#0271E4] hover:bg-blue-50"
                         asChild
                     >
-                        <a href="http://localhost:5173/recruiter" target="_blank" rel="noopener noreferrer">
+                        <a href="https://talenthub360.onrender.com" target="_blank" rel="noopener noreferrer">
                             Dashboard
                         </a>
                     </Button>
