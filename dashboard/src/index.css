@@ -1,0 +1,81 @@
+:root {
+  /* Brand Colors */
+  --primary-blue: #0271E4;
+  --primary-hover: #025bb5;
+  
+  /* Backgrounds */
+  --bg-main: #F8FAFC;
+  --bg-white: #FFFFFF;
+  --border-color: #E2E8F0;
+  
+  /* Text */
+  --text-main: #0F172A;
+  --text-muted: #64748B;
+  
+  /* Module Accents */
+  --accent-health-bg: #F0F9FF;
+  --accent-health-text: #0369A1;
+  
+  --accent-ausbildung-bg: #F0FDF4;
+  --accent-ausbildung-text: #15803D;
+  
+  --accent-uni-bg: #FAF5FF;
+  --accent-uni-text: #7E22CE;
+  
+  --accent-worker-bg: #FFF7ED;
+  --accent-worker-text: #C2410C;
+
+  font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color-scheme: light;
+  color: var(--text-main);
+  background-color: var(--bg-main);
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  width: 100%;
+  min-height: 100vh;
+  margin: 0;
+  display: block;
+}
+
+a {
+  font-weight: 500;
+  color: var(--primary-blue);
+  text-decoration: inherit;
+}
+a:hover {
+  text-decoration: underline;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  color: var(--text-main);
+  font-weight: 600;
+  line-height: 1.1;
+}
+
+/* Utilities */
+.card-shadow {
+  box-shadow: 0 1px 3px 0 rgb(0 0 0 / 0.1), 0 1px 2px -1px rgb(0 0 0 / 0.1);
+}
+
+.premium-gradient-text {
+  background: linear-gradient(135deg, #0271E4 0%, #7E22CE 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  color: transparent;
+}
